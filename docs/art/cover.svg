@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img">
+<title>AI Development OS</title>
+<rect width="1200" height="272" fill="#242522"/>
+<g transform="translate(78 68)" opacity="1">
+<g transform="rotate(0)" opacity="1">
+<path d="M0 0 Q-3 -17 14 -14 Q17 3 0 0" fill="#ef8452"/>
+</g>
+<g transform="rotate(90)" opacity="1">
+<path d="M0 0 Q-3 -17 14 -14 Q17 3 0 0" fill="#ef8452"/>
+</g>
+<g transform="rotate(180)" opacity="1">
+<path d="M0 0 Q-3 -17 14 -14 Q17 3 0 0" fill="#ef8452"/>
+</g>
+<g transform="rotate(270)" opacity="1">
+<path d="M0 0 Q-3 -17 14 -14 Q17 3 0 0" fill="#ef8452"/>
+</g>
+<ellipse cx="0" cy="0" rx="3" ry="3" fill="#242522" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<text x="110" y="75" font-size="20" font-family="Helvetica Neue, Arial, sans-serif" fill="#fff1d4" font-weight="500" letter-spacing="3.7">JASPER   /   CODE  REVIEW</text>
+<text x="60" y="187" font-size="72" font-family="Baskerville, Georgia, Times New Roman, serif" fill="#fff1d4" letter-spacing="-2">AI Development OS</text>
+<path d="M66 226H176" fill="none" stroke="#ef8452" stroke-width="3"/>
+<path d="M176 226H570" fill="none" stroke="#cfb689" stroke-width="1" opacity="0.66"/>
+<g transform="translate(966 136)" opacity="1">
+<ellipse cx="17" cy="-10" rx="100" ry="100" fill="#ef8452" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="17" cy="-10" rx="113" ry="113" fill="none" stroke="#cfb689" stroke-width="1.3" opacity="1"/>
+<g transform="translate(0 65)" opacity="1">
+<path d="M-154 0L0 -63L154 0L0 63Z" fill="#242522" stroke="#fff1d4" stroke-width="1.9"/>
+</g>
+<g transform="translate(0 45)" opacity="1">
+<path d="M-154 0L0 -63L154 0L0 63Z" fill="#242522" stroke="#fff1d4" stroke-width="1.9"/>
+</g>
+<g transform="translate(0 25)" opacity="1">
+<path d="M-154 0L0 -63L154 0L0 63Z" fill="#242522" stroke="#fff1d4" stroke-width="1.9"/>
+</g>
+<g transform="translate(0 5)" opacity="1">
+<path d="M-154 0L0 -63L154 0L0 63Z" fill="#242522" stroke="#fff1d4" stroke-width="1.9"/>
+</g>
+<g transform="translate(0 -15)" opacity="1">
+<path d="M-154 0L0 -63L154 0L0 63Z" fill="#242522" stroke="#fff1d4" stroke-width="1.9"/>
+</g>
+<g transform="translate(0 -35)" opacity="1">
+<path d="M-154 0L0 -63L154 0L0 63Z" fill="#3a3b36" stroke="#fff1d4" stroke-width="1.9"/>
+</g>
+<path d="M-41 -50L-73 -36L-41 -22M41 -50L73 -36L41 -22M14 -58L-14 -14" fill="none" stroke="#ef8452" stroke-width="5"/>
+<g transform="translate(-146 -85) scale(14)" opacity="1">
+<path d="M0 -1 Q.035 -.045 1 0 Q.045 .045 0 1 Q-.045 .045 -1 0 Q-.045 -.045 0 -1" fill="#cfb689"/>
+</g>
+<g transform="translate(151 74) scale(9)" opacity="1">
+<path d="M0 -1 Q.035 -.045 1 0 Q.045 .045 0 1 Q-.045 .045 -1 0 Q-.045 -.045 0 -1" fill="#cfb689"/>
+</g>
+</g>
+</svg>

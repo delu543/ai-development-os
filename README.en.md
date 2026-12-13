@@ -1,6 +1,8 @@
-# AI Development OS
+<a id="ai-development-os"></a>
 
-Give Codex or Claude Code a product repository, a local checkout, or a handoff from another development agent. The skill follows actual user journeys, records the evidence for each finding, and groups the fixes into batches you can accept or send back.
+# <picture><img src="docs/art/cover.svg" width="100%" alt="AI Development OS"></picture>
+
+Review a repository with Codex or Claude Code. Trace a user task, check where it fails, and choose which fixes to verify first.
 
 [Download the skill](https://github.com/delu543/ai-development-os/releases/latest/download/ai-development-os.zip) · [Read a sample audit](examples/calendar-audit.md) · [中文](README.md) · [MIT license](LICENSE)
 

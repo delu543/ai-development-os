@@ -1,10 +1,14 @@
-# AI Development OS
+<a id="ai-development-os"></a>
 
-把一个产品仓库交给 Codex 或 Claude Code，查清用户能做成什么、哪里会失败、下一批先改什么。给一个仓库链接、本地路径，或上游开发 AI 的归档回执，就能开始。
+# <picture><img src="docs/art/cover.svg" width="100%" alt="AI Development OS"></picture>
+
+用 Codex 或 Claude Code 审查一个产品，找出用户会卡在哪里，排定修复顺序，再逐项复验。
 
 [下载 Skill](https://github.com/delu543/ai-development-os/releases/latest/download/ai-development-os.zip) · [看一份完整报告](examples/calendar-audit.md) · [English](README.en.md) · [MIT 许可证](LICENSE)
 
 ## 开始使用
+
+可以从仓库链接、本地路径或开发方的归档回执开始。
 
 **1. 装一次。** 下载 ZIP，解压后将整个 `ai-development-os` 文件夹放到对应工具的个人技能目录，确认该文件夹里直接有 `SKILL.md`。只想试一次，也可让 AI 读取解压目录中的 `SKILL.md`。[下载最新版](https://github.com/delu543/ai-development-os/releases/latest) · [安装与项目级用法](ai-development-os/README.md)
 
