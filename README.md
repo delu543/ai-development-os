@@ -49,7 +49,7 @@
 
 [Skill 入口](ai-development-os/SKILL.md)　·　[16 项审查说明](ai-development-os/references/)　·　[测试与复验](tests/README.md)　·　[版本记录](CHANGELOG.md)
 
-两个本地工具只依赖 Python 标准库，仓库盘点另需 Git。可以从源码运行既有检查，或把示例报告转成自己的离线看板。示例含待补证项目，报告工具会生成 HTML 并返回状态码 1。[本地工具说明](ai-development-os/README.md) · [验证记录](验证记录.md)
+两个本地工具只依赖 Python 标准库，仓库盘点另需 Git。可以从源码运行既有检查，或把示例报告转成自己的离线看板。示例含待补证项目，报告工具会生成 HTML 并返回状态码 1。[本地工具说明](ai-development-os/README.md) · [验证记录](docs/验证记录.md)
 
 ```sh
 python3 tests/test_coverage.py
